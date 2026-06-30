@@ -56,6 +56,59 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
+// ===========================
+// LIGHTBOX
+// ===========================
+const lightbox        = document.getElementById('lightbox');
+const lightboxOverlay = document.getElementById('lightboxOverlay');
+const lightboxImg     = document.getElementById('lightboxImg');
+const lightboxClose   = document.getElementById('lightboxClose');
+const lightboxPrev    = document.getElementById('lightboxPrev');
+const lightboxNext    = document.getElementById('lightboxNext');
+
+const triggers = [...document.querySelectorAll('.lightbox-trigger')];
+let currentIdx = 0;
+
+function openLightbox(idx) {
+  currentIdx = idx;
+  const t = triggers[idx];
+  lightboxImg.src = t.dataset.src;
+  lightboxImg.alt = t.dataset.alt || '';
+  lightbox.classList.add('open');
+  lightboxOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  lightboxPrev.style.display = triggers.length > 1 ? 'flex' : 'none';
+  lightboxNext.style.display = triggers.length > 1 ? 'flex' : 'none';
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightboxOverlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function showPrev() {
+  currentIdx = (currentIdx - 1 + triggers.length) % triggers.length;
+  lightboxImg.src = triggers[currentIdx].dataset.src;
+}
+
+function showNext() {
+  currentIdx = (currentIdx + 1) % triggers.length;
+  lightboxImg.src = triggers[currentIdx].dataset.src;
+}
+
+triggers.forEach((el, idx) => el.addEventListener('click', () => openLightbox(idx)));
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxOverlay.addEventListener('click', closeLightbox);
+lightboxPrev.addEventListener('click', showPrev);
+lightboxNext.addEventListener('click', showNext);
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') showPrev();
+  if (e.key === 'ArrowRight') showNext();
+});
+
 // Language toggle
 const langToggle = document.getElementById('langToggle');
 const translations = {

@@ -63,34 +63,32 @@
         <a href="#menu" class="btn-outline">View Our Menu</a>
       </div>
       <div class="about-images fade-in">
-        <div class="about-img-main">
+        <div class="about-img-main lightbox-trigger" data-src="assets/images/cafe-kiosk.png" data-alt="Lily House outdoor café kiosk">
           <img src="assets/images/cafe-kiosk.png" alt="Lily House outdoor café kiosk" loading="lazy" />
+          <div class="img-zoom-hint">&#10549; View</div>
         </div>
-        <div class="about-img-secondary">
+        <div class="about-img-secondary lightbox-trigger" data-src="assets/images/cafe-seating.png" data-alt="Lily House outdoor seating">
           <img src="assets/images/cafe-seating.png" alt="Lily House outdoor seating" loading="lazy" />
+          <div class="img-zoom-hint">&#10549; View</div>
         </div>
-        <div class="about-img-secondary">
+        <div class="about-img-secondary lightbox-trigger" data-src="assets/images/cafe-interior.png" data-alt="Lily House café interior">
           <img src="assets/images/cafe-interior.png" alt="Lily House café interior" loading="lazy" />
+          <div class="img-zoom-hint">&#10549; View</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== GALLERY STRIP ===================== -->
-  <div class="gallery-strip">
-    <div class="strip-item fade-in">
-      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80&fit=crop" alt="Lily House Café" loading="lazy" />
-    </div>
-    <div class="strip-item fade-in">
-      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=500&q=80&fit=crop" alt="Lily House Seating" loading="lazy" />
-    </div>
-    <div class="strip-item fade-in">
-      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80&fit=crop" alt="Lily House Coffee" loading="lazy" />
-    </div>
-    <div class="strip-item fade-in">
-      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&q=80&fit=crop" alt="Lily House Ambiance" loading="lazy" />
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8592;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8594;</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="" />
     </div>
   </div>
+  <div id="lightboxOverlay" class="lightbox-overlay"></div>
 
   <!-- ===================== MENU ===================== -->
   <section id="menu" class="section">
