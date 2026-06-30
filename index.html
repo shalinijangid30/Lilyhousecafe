@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lily House Café — Qatar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-lang="en">
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="navbar">
+    <div class="nav-left">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <a href="#hero" class="nav-logo">LILY HOUSE</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu"  data-en="Menu"     data-ar="القائمة">Menu</a></li>
+      <li><a href="#about" data-en="About"    data-ar="عنا">About</a></li>
+      <li><a href="#visit" data-en="Visit Us" data-ar="زيارتنا">Visit Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN / ع</button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-video-wrap">
+      <video id="heroVideo" autoplay muted loop playsinline>
+        <source src="assets/video/hero.mov" type="video/mp4" />
+        <source src="assets/video/hero.mov" type="video/quicktime" />
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. Qatar</p>
+      <h1 class="hero-logo">LILY<br/><span class="hero-house">HOUSE</span></h1>
+      <p class="hero-tagline">Where every cup blooms with intention</p>
+      <a href="#menu" class="btn-ghost">Explore Menu</a>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section section-dark">
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <span class="section-label">Our Story</span>
+        <h2>A Café Built<br/>on Quiet Moments</h2>
+        <p>Lily House was born from a desire to create a sanctuary — a place where the ritual of coffee becomes a pause in your day. Nestled in the heart of Qatar, we source exceptional beans, craft each cup with intention, and design every corner of our space to invite you to stay a little longer.</p>
+        <p>From our signature specialty beans to our hand-crafted drinks, everything at Lily House is made with care — for the love of flavour, and for the people who seek it.</p>
+        <a href="#menu" class="btn-outline">View Our Menu</a>
+      </div>
+      <div class="about-images fade-in">
+        <div class="about-img-main">
+          <img src="assets/images/cafe-kiosk.jpg" alt="Lily House outdoor café kiosk" loading="lazy" />
+        </div>
+        <div class="about-img-secondary">
+          <img src="assets/images/cafe-seating.jpg" alt="Lily House outdoor seating" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY STRIP ===================== -->
+  <div class="gallery-strip">
+    <div class="strip-item fade-in">
+      <img src="assets/images/cafe-kiosk.jpg" alt="Lily House Café" loading="lazy" />
+    </div>
+    <div class="strip-item fade-in">
+      <img src="assets/images/cafe-seating.jpg" alt="Lily House Seating" loading="lazy" />
+    </div>
+    <div class="strip-item fade-in">
+      <img src="assets/images/cafe-kiosk.jpg" alt="Lily House Coffee" loading="lazy" />
+    </div>
+    <div class="strip-item fade-in">
+      <img src="assets/images/cafe-seating.jpg" alt="Lily House Ambiance" loading="lazy" />
+    </div>
+  </div>
+
+  <!-- ===================== MENU ===================== -->
+  <section id="menu" class="section">
+    <div class="section-header">
+      <span class="section-label">What We Serve</span>
+      <h2>The Menu</h2>
+      <p class="section-sub">Every cup tells a story. Every bite, a memory.</p>
+    </div>
+
+    <div class="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="hot">Hot Drinks</button>
+      <button class="filter-btn" data-filter="cold">Cold Drinks</button>
+      <button class="filter-btn" data-filter="matcha">Matcha</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="dessert">Desserts</button>
+      <button class="filter-btn" data-filter="bakery">Bakery</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- HOT DRINKS -->
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/espresso.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Espresso</h3>
+          <p>Pure, bold, single or double shot from our signature Lily House blend</p>
+          <span class="price">QAR 12</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/latte.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Café Latte</h3>
+          <p>Velvety steamed milk with a double shot of espresso, silky smooth</p>
+          <span class="price">QAR 18</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/cappuccino.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Cappuccino</h3>
+          <p>Classic espresso with equal parts steamed milk and foam</p>
+          <span class="price">QAR 17</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/flat-white.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Flat White</h3>
+          <p>Concentrated espresso with microfoam milk — smooth and intense</p>
+          <span class="price">QAR 18</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/cortado.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Cortado</h3>
+          <p>Equal parts espresso and warm milk, cutting through bitterness</p>
+          <span class="price">QAR 16</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="hot">
+        <div class="menu-card-img" style="background-image:url('assets/images/filter.jpg')">
+          <span class="menu-tag">Hot</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Filter Coffee</h3>
+          <p>Slow-brewed pour-over using our single-origin Guatemala beans</p>
+          <span class="price">QAR 20</span>
+        </div>
+      </div>
+
+      <!-- COLD DRINKS -->
+      <div class="menu-card fade-in" data-category="cold">
+        <div class="menu-card-img" style="background-image:url('assets/images/iced-latte.jpg')">
+          <span class="menu-tag">Cold</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Iced Latte</h3>
+          <p>Double espresso over ice with cold milk — refreshing and bold</p>
+          <span class="price">QAR 20</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="cold">
+        <div class="menu-card-img" style="background-image:url('assets/images/cold-brew.jpg')">
+          <span class="menu-tag">Cold</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Cold Brew</h3>
+          <p>Steeped for 18 hours, smooth and naturally sweet with low acidity</p>
+          <span class="price">QAR 22</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="cold">
+        <div class="menu-card-img" style="background-image:url('assets/images/lily-signature.jpg')">
+          <span class="menu-tag">Signature</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Lily Signature</h3>
+          <p>Espresso, rose water, vanilla foam, and fresh berries — our icon</p>
+          <span class="price">QAR 28</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="cold">
+        <div class="menu-card-img" style="background-image:url('assets/images/caramel-frappe.jpg')">
+          <span class="menu-tag">Cold</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Caramel Cloud</h3>
+          <p>Blended espresso with salted caramel, milk, and cloud foam</p>
+          <span class="price">QAR 26</span>
+        </div>
+      </div>
+
+      <!-- MATCHA -->
+      <div class="menu-card fade-in" data-category="matcha">
+        <div class="menu-card-img" style="background-image:url('assets/images/matcha-latte.jpg')">
+          <span class="menu-tag">Matcha</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Matcha Latte</h3>
+          <p>Ceremonial grade matcha whisked with steamed oat milk</p>
+          <span class="price">QAR 22</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="matcha">
+        <div class="menu-card-img" style="background-image:url('assets/images/iced-matcha.jpg')">
+          <span class="menu-tag">Matcha</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Iced Matcha</h3>
+          <p>Chilled ceremonial matcha over ice with your choice of milk</p>
+          <span class="price">QAR 24</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="matcha">
+        <div class="menu-card-img" style="background-image:url('assets/images/matcha-rose.jpg')">
+          <span class="menu-tag">Signature</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Matcha Rose</h3>
+          <p>Matcha layered with rose syrup and steamed milk — floral and earthy</p>
+          <span class="price">QAR 26</span>
+        </div>
+      </div>
+
+      <!-- FOOD -->
+      <div class="menu-card fade-in" data-category="food">
+        <div class="menu-card-img" style="background-image:url('assets/images/avocado-toast.jpg')">
+          <span class="menu-tag">Food</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Avocado Toast</h3>
+          <p>Sourdough, smashed avocado, poached egg, chili flakes, micro herbs</p>
+          <span class="price">QAR 45</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="food">
+        <div class="menu-card-img" style="background-image:url('assets/images/eggs-benedict.jpg')">
+          <span class="menu-tag">Breakfast</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Eggs Benedict</h3>
+          <p>Poached eggs on brioche with smoked salmon and hollandaise sauce</p>
+          <span class="price">QAR 55</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="food">
+        <div class="menu-card-img" style="background-image:url('assets/images/grilled-chicken.jpg')">
+          <span class="menu-tag">Main</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Grilled Chicken Salad</h3>
+          <p>Chargrilled chicken, mixed greens, cherry tomatoes, lemon tahini</p>
+          <span class="price">QAR 58</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="food">
+        <div class="menu-card-img" style="background-image:url('assets/images/truffle-pasta.jpg')">
+          <span class="menu-tag">Pasta</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Truffle Pasta</h3>
+          <p>Fettuccine with black truffle cream, parmesan, and crispy shallots</p>
+          <span class="price">QAR 68</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="food">
+        <div class="menu-card-img" style="background-image:url('assets/images/club-sandwich.jpg')">
+          <span class="menu-tag">Sandwich</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Lily Club Sandwich</h3>
+          <p>Triple-decker with grilled chicken, turkey, cheddar, and aioli</p>
+          <span class="price">QAR 52</span>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-card fade-in" data-category="dessert">
+        <div class="menu-card-img" style="background-image:url('assets/images/tiramisu.jpg')">
+          <span class="menu-tag">Dessert</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Tiramisú</h3>
+          <p>Classic Italian tiramisú with espresso-soaked savoiardi and mascarpone</p>
+          <span class="price">QAR 35</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="dessert">
+        <div class="menu-card-img" style="background-image:url('assets/images/lily-cake.jpg')">
+          <span class="menu-tag">Signature</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Lily Cake</h3>
+          <p>Vanilla sponge layered with rose cream, fresh berries, and edible flowers</p>
+          <span class="price">QAR 38</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="dessert">
+        <div class="menu-card-img" style="background-image:url('assets/images/cheesecake.jpg')">
+          <span class="menu-tag">Dessert</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>New York Cheesecake</h3>
+          <p>Dense, creamy cheesecake on a buttery biscuit base with berry compote</p>
+          <span class="price">QAR 32</span>
+        </div>
+      </div>
+
+      <!-- BAKERY -->
+      <div class="menu-card fade-in" data-category="bakery">
+        <div class="menu-card-img" style="background-image:url('assets/images/croissant.jpg')">
+          <span class="menu-tag">Bakery</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Butter Croissant</h3>
+          <p>Laminated, flaky, golden — baked fresh daily</p>
+          <span class="price">QAR 15</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bakery">
+        <div class="menu-card-img" style="background-image:url('assets/images/pistachio-danish.jpg')">
+          <span class="menu-tag">Bakery</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Pistachio Danish</h3>
+          <p>Flaky pastry with pistachio cream, honey glaze, and crushed nuts</p>
+          <span class="price">QAR 20</span>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bakery">
+        <div class="menu-card-img" style="background-image:url('assets/images/banana-bread.jpg')">
+          <span class="menu-tag">Bakery</span>
+        </div>
+        <div class="menu-card-info">
+          <h3>Banana Bread</h3>
+          <p>Moist banana loaf with walnuts and a drizzle of caramel butter</p>
+          <span class="price">QAR 18</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== VISIT ===================== -->
+  <section id="visit" class="section section-dark">
+    <div class="section-header">
+      <span class="section-label">Find Us</span>
+      <h2>Visit Us</h2>
+      <p class="section-sub">Two locations to serve you across Qatar.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card fade-in">
+        <span class="visit-number">01</span>
+        <h3>Mall of Qatar</h3>
+        <p>Al Rayyan<br />Mall of Qatar, Doha</p>
+        <div class="visit-hours">
+          <span class="hours-label">Hours</span>
+          <span>Sun – Thu: 8:00 AM – 11:30 PM</span>
+          <span>Fri – Sat: 8:00 AM – 12:00 AM</span>
+        </div>
+        <a href="https://maps.google.com/?q=Mall+of+Qatar+Doha" target="_blank" rel="noopener" class="btn-ghost visit-btn">Get Directions</a>
+      </div>
+      <div class="visit-card fade-in">
+        <span class="visit-number">02</span>
+        <h3>West Walk</h3>
+        <p>West Walk District<br />Salwa Road, Doha</p>
+        <div class="visit-hours">
+          <span class="hours-label">Hours</span>
+          <span>Sun – Thu: 8:00 AM – 11:30 PM</span>
+          <span>Fri – Sat: 8:00 AM – 12:00 AM</span>
+        </div>
+        <a href="https://maps.google.com/?q=West+Walk+Salwa+Road+Doha" target="_blank" rel="noopener" class="btn-ghost visit-btn">Get Directions</a>
+      </div>
+      <div class="visit-card fade-in">
+        <span class="visit-number">03</span>
+        <h3>Order Online</h3>
+        <p>Delivered to<br />your door via Snoonu</p>
+        <div class="visit-hours">
+          <span class="hours-label">Delivery</span>
+          <span>~50 min delivery time</span>
+          <span>Rated 4.7 ★ on Snoonu</span>
+        </div>
+        <a href="https://snoonu.com/restaurants/lily-house-cafe" target="_blank" rel="noopener" class="btn-ghost visit-btn">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">LILY HOUSE</div>
+        <p>Born in Qatar, crafted for every moment.</p>
+        <a href="https://www.instagram.com/lilyhouse.qa/" target="_blank" rel="noopener" class="footer-ig" aria-label="Lily House Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          @lilyhouse.qa
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit Us</a>
+        <a href="https://snoonu.com/restaurants/lily-house-cafe" target="_blank" rel="noopener">Order Online</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Lily House Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
